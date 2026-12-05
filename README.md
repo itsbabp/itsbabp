@@ -27,8 +27,8 @@ student · programmer · photographer
 ```text
 [REDACTED]@github  ✦  荒坂 蒼空
 ──────────────────────────────
-🏢 荒坂社 · arasaka corp
-🌏 australia  [utc+10:30]
+🏢 [REDACTED] · [REDACTED]
+🌏 [REDACTED]  [utc+10:30]
 🛠️ homelab, ui tinkering, themes
 🎨 anything really
 💻 batch · powershell · css · html
