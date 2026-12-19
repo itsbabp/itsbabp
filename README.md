@@ -7,8 +7,6 @@
 
 student · programmer · photographer · lighting & sound tech
 
-<a href="https://bit.ly/pixiebabp"><img src="https://img.shields.io/badge/contact-bit.ly%2Fpixiebabp-A4133C?style=for-the-badge&labelColor=000000" alt="contact"></a>
-
 ✦｡°✩ ✦｡°✩ ✦｡°✩
 
 <img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=500&size=22&duration=3500&pause=500&color=C2183F&center=true&vCenter=true&multiline=false&repeat=false&width=700&height=60&lines=about+me+(%E6%A6%82%E8%A6%81)" alt="about me">
