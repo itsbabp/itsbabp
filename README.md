@@ -50,7 +50,7 @@ student · programmer · photographer · lighting & sound tech
 
 </div>
 
-- 🛠️ **[portfolio](https://github.com/itsbabp/portfolio)**: an Arasaka retro-cyberpunk homelab home page / photography site
+- 🛠️ **[skyleriee](https://github.com/itsbabp/skyleriee)**: my photography portfolio & about my lighting/sound. all in one 
 - 🛠️ netwatch browser: a browser built on firefox to look like the netwatch browser in cyberpunk 2077
 
 <div align="center">
