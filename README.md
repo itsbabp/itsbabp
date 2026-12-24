@@ -24,7 +24,7 @@ student · programmer · photographer · lighting & sound tech
 <td>
 
 ```text
-[REDACTED]@github  ✦  荒坂 蒼空
+鍛冶 蒼空
 ──────────────────────────────
 🏢 Arasaka Corp
 🌏 [REDACTED]  [utc+10:30]
