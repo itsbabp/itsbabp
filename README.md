@@ -26,7 +26,7 @@ student · programmer · photographer · lighting & sound tech
 ```text
 [REDACTED]@github  ✦  荒坂 蒼空
 ──────────────────────────────
-🏢 [REDACTED] · [REDACTED]
+🏢 Arasaka Corp
 🌏 [REDACTED]  [utc+10:30]
 🛠️ homelab, ui tinkering, themes
 🎨 anything really
