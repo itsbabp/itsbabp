@@ -24,15 +24,14 @@ student · programmer · photographer · lighting & sound tech
 <td>
 
 ```text
-   鍛冶 蒼空
+鍛冶 蒼空
 ──────────────────────────────
 🏢 Arasaka Corp
 🌏 [REDACTED]  [utc+10:30]
 🛠️ homelab, ui tinkering, themes
 🎨 anything really
 💻 batch · powershell · css · html
-💫 the one thing you should never give up on,
-   is the desire to become the person you want to be.
+
 ```
 
 </td>
