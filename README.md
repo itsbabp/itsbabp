@@ -3,7 +3,8 @@
 <!-- swap this wave for your own picture: upload it to assets/header.jpg and use <img src="assets/header.jpg" width="100%"> -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=A4133C&height=120&section=header" width="100%" alt="">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Inconsolata&weight=500&size=38&duration=3500&pause=500&color=C2183F&center=true&vCenter=true&multiline=true&repeat=false&width=700&height=130&lines=hello!+%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF;i%27m+sky+(%E8%92%BC%E7%A9%BA)" alt="hello! こんにちは, i'm sky (蒼空)">
+<img src="https://ascii.rest/banner/Araska.svg?color=ff3131&shadow=single&tagline=A%20bright%20future%20together" alt="arasaka banner">
+<!-- <img src="https://readme-typing-svg.demolab.com/?font=Inconsolata&weight=500&size=38&duration=3500&pause=500&color=C2183F&center=true&vCenter=true&multiline=true&repeat=false&width=700&height=130&lines=hello!+%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF;i%27m+sky+(%E8%92%BC%E7%A9%BA)" alt="hello! こんにちは, i'm sky (蒼空)"> -->
 
 student · programmer · photographer · lighting & sound tech
 
